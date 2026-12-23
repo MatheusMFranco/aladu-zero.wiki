@@ -1,0 +1,1 @@
+Aladu Zero by Matheus de Franco · [Repository](https://github.com/MatheusMFranco/aladu-zero) · [Releases](https://github.com/MatheusMFranco/aladu-zero/releases) · [License](https://github.com/MatheusMFranco/aladu-zero/blob/main/LICENSE)
